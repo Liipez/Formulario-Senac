@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700;800&display=swap');
+
+body{
+    margin: 0;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+body*{
+    box-sizing: border-box;
+}
+
+.main-login{
+    position: relative;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(180deg, #b653d4, #405feb, #36c2e6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left-login > h1 {
+    font-size: 3vw;
+    color: rgb(255, 255, 255);
+}
+
+.left-login-image {
+    width: 35vw;
+}
+
+.right-login{
+    width: 50vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-login{
+    width: 50%;
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px 35px;
+    background: rgba(30, 255, 0, 0);
+    border-radius: 20px;
+    box-shadow: 0px 10px 40px rgb(40, 40, 40);
+}
+
+.card-login > h1 {
+    color: rgb(255, 255, 255);
+    font-weight: 800;
+    margin: 0;
+}
+
+.textfield{
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+}
+
+.textfield > input {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+    background: rgb(42, 79, 158);
+    color: white;
+    font-size: 12pt;
+    box-shadow: 0px 10px 40px rgb(147, 45, 194);
+    outline: none;
+    box-sizing: border-box;
+}
+
+.textfield > label {
+    color: rgb(228, 222, 222);
+    margin-bottom: 10px;
+}                                                   
+
+.textfield > input::placeholder{
+    color: rgb(241, 235, 235);
+}
+
+.btn-login {
+    width: 100%;
+    padding: 16px 0px;
+    margin: 25px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: rgb(255, 255, 255);
+    background: rgb(179, 21, 211);
+}
+
+.rodape{
+    position: absolute; 
+    top: 95%;
+    color: rgb(255, 255, 255);
+    width: 100%;
+    padding-left: 50%;
+    margin-left: 114%;
+}
+    
+@media only screen and (max-width: 950px) {
+    .card-login{
+        width: 85%;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .main-login{
+        flex-direction: column;
+    }
+
+    .left-login > h1{
+        display: none;
+    }
+
+    .left-login{
+        width: 100%;
+        height: auto;
+    }
+
+    .right-login{
+        width: 100%;
+        height: auto;
+    }
+
+    .left-login-image{
+        width: 50vw;
+    }
+
+    .card-login{
+        width: 90%;
+    }
+    
+    .rodape{
+        width: 100%;
+        padding-left: 13%;
+    }
+}
+
+.main-login::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: 
+    radial-gradient(#fff, 1px, transparent 1px),
+    radial-gradient(#fff, 1.5px, transparent 1.5px),
+    radial-gradient(#fff, 2px, transparent 2px);
+    background-size: 
+    180px 210px,
+    240px 220px,        
+    300px 260px;
+    background-position: 
+    0 0,
+    60px 90px,
+    130px 180px;
+    z-index: 0;
+}
